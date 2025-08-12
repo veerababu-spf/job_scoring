@@ -2,4 +2,5 @@
 2. streamlit run app.py
 3. python -m venv venv
 4. .\venv\Scripts\activate
+5. pip install rapidfuzz
  
