@@ -1,0 +1,52 @@
+# Ignore zip files
+*.zip
+
+# Python cache / compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.env/
+.venv/
+
+# Environment & secrets
+.env
+*.env
+secrets.json
+
+# macOS / Linux / Windows OS junk
+.DS_Store
+Thumbs.db
+
+# Streamlit specific
+.streamlit/
+.streamlit/secrets.toml
+
+# Logs
+*.log
+logs/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# IDE settings
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
